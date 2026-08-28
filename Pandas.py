@@ -14,7 +14,7 @@ temp_series = pd.Series(temperatures)
 days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 
 			'Friday', 'Saturday', 'Sunday']
 
-temp_series = pd.Series(temperatures, index=days)
+# temp_series = pd.Series(temperatures, index=days)
 
 print(temp_series)
 # print("temp_series: ")
